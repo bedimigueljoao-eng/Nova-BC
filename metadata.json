@@ -1,0 +1,6 @@
+{
+  "name": "Bac Bo Intelligence AI",
+  "description": "Android statistical analysis, pattern recognition, and machine learning laboratory for Bac Bo and Baccarat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
